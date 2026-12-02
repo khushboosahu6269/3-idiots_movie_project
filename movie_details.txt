@@ -1,0 +1,14 @@
+movie name: 3 idiots
+Release year: 2009
+Director : Rajkumar Hirani
+Genre: Comedy Drama
+language: Hindi
+
+Main Cast:
+1. Aamir khan
+2. R. Madhavan
+3. Sharman joshi
+4. Kareena Kapoor
+
+Movie Theme:
+Friendship ,Education and life.
