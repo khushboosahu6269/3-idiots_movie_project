@@ -41,3 +41,5 @@ Tools Used
 Conclusion
 
 This project helps organize movie information and provides practical experience in Git and GitHub version control.
+
+![3 Idiots Movie Poster](Image/3-idiots_poster.jpg)
